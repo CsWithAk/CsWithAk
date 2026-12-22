@@ -63,6 +63,19 @@ async function main() {
 
   // Keep the banner portrait synchronized with the current CMS profile image.
   const portraitUrl = safeUrl(p.image) || "https://uploads.onecompiler.io/437pmbpya/1784997619776/Amit_Img%5B1%5D.jpg";
+
+  // Download the CMS portrait into the repository. GitHub README rendering is
+  // unreliable with remote images embedded inside SVG files.
+  await fs.mkdir("assets", { recursive: true });
+  const portraitResponse = await fetch(portraitUrl, { signal: AbortSignal.timeout(30000) });
+  if (!portraitResponse.ok) {
+    throw new Error(`Could not download profile image: HTTP ${portraitResponse.status}`);
+  }
+  const portraitBytes = Buffer.from(await portraitResponse.arrayBuffer());
+  if (!portraitBytes.length) throw new Error("Downloaded profile image is empty.");
+  await fs.writeFile("assets/profile-photo.jpg", portraitBytes);
+  console.log(`Downloaded profile image (${portraitBytes.length} bytes).`);
+
   const escapeXml = (value) => String(value).replace(/[&<>"']/g, (ch) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;"
   }[ch]));

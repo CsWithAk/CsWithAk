@@ -2,8 +2,10 @@
 
 ## Files
 - `README.md` — redesigned profile README.
-- `assets/profile-banner.svg` — custom branded header.
-- `scripts/generate-readme.js` — syncs CMS data into README sections.
+- `assets/profile-banner.png` — GitHub-compatible branded header with the locally embedded portrait.
+- `assets/profile-photo.jpg` — downloaded from the portfolio CMS by GitHub Actions.
+- `scripts/generate-readme.js` — syncs CMS data and downloads the current profile photo.
+- `scripts/render-banner.py` — creates the PNG banner using Pillow.
 - `.github/workflows/update-profile-readme.yml` — scheduled/manual automation.
 
 ## Install
@@ -32,4 +34,7 @@ The workflow also runs every six hours. It uses the built-in `GITHUB_TOKEN` with
 
 ## Profile photo in the banner
 
-The banner displays a circular portrait on the right. The automation reads `profile.image` from the portfolio API and regenerates `assets/profile-banner.svg` on every run. A profile image URL from the portfolio seed data is used only as a fallback if the API profile image is empty. Update the image from the portfolio Admin Dashboard to change the portrait source.
+The banner displays a circular portrait on the right. On every run, the workflow reads `profile.image` from the portfolio API, downloads it into `assets/profile-photo.jpg`, and renders `assets/profile-banner.png`. The photo is embedded directly in the PNG, so GitHub does not need to load an external image inside an SVG. If the API image field is empty, the generator uses the existing portfolio seed-photo URL as a fallback. Update the image from the portfolio Admin Dashboard to change the portrait source.
+
+
+The workflow installs Pillow, renders the PNG banner, and commits both the generated banner and portrait. After pushing the files, run the workflow once manually from the Actions tab.
