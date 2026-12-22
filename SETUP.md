@@ -38,3 +38,8 @@ The banner displays a circular portrait on the right. On every run, the workflow
 
 
 The workflow installs Pillow, renders the PNG banner, and commits both the generated banner and portrait. After pushing the files, run the workflow once manually from the Actions tab.
+
+
+### Important: banner fallback and first run
+
+The README initially points to the existing `assets/profile-banner.svg`, so the banner remains visible before the first successful workflow run. The workflow then downloads `profile.image` from the portfolio API, creates `assets/profile-photo.jpg`, renders `assets/profile-banner.png`, and only then switches README to the PNG. It commits README and both image assets together. If the workflow fails before rendering, the SVG fallback remains referenced and the banner will not disappear.

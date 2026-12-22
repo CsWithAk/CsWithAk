@@ -3,7 +3,7 @@
  * Node.js 20+, no third-party npm dependencies.
  */
 const API_URL = process.env.PORTFOLIO_API_URL ||
-  "https://cswithak.netlify.app/api/public/github-profile";
+  "https://cswithak.onrender.com/api/public/github-profile";
 const fs = await import("node:fs/promises");
 
 const clean = (v) => Array.isArray(v) ? v.map(clean).filter(Boolean).join("\n\n")

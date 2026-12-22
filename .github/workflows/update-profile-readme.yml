@@ -40,6 +40,9 @@ jobs:
       - name: Render GitHub-compatible PNG banner
         run: python scripts/render-banner.py
 
+      - name: Switch README to PNG after it exists
+        run: python scripts/activate-png-banner.py
+
       - name: Commit and push changes
         run: |
           git config user.name "github-actions[bot]"

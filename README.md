@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.png" alt="Amit Kumar — CsWithAk developer profile with portrait" width="100%" />
+<img src="./assets/profile-banner.svg" alt="Amit Kumar — CsWithAk developer profile with portrait" width="100%" />
 
 ### Building useful products. Learning continuously. Shipping with purpose.
 
