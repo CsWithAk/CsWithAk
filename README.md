@@ -1,11 +1,11 @@
 <div align="center">
    
 <p align="center">
-  <img src="./assets/profile-banner.svg"
+  <img src="./assets/profile-banner.png"
        alt="Amit Kumar Profile Banner"
        width="100%">
 </p>
-<!-- <img src="./assets/profile-banner.svg" alt="Amit Kumar — CsWithAk developer profile with portrait" width="100%" /> -->
+<!-- <img src="./assets/profile-banner.png" alt="Amit Kumar — CsWithAk developer profile with portrait" width="100%" /> -->
 
 ### Building useful products. Learning continuously. Shipping with purpose.
 
@@ -20,16 +20,12 @@
 
 ## 👨‍💻 About Me
 
-I'm **Amit Kumar**, a Computer Science & Engineering student and Full-Stack Developer interested in building practical, user-focused software.
+I'm **Amit Kumar**, a Computer Science Engineering student and Full-Stack Developer passionate about building innovative tech solutions. I work with Python, Java, JavaScript, MERN Stack, and Data Analytics. As the
 
+**Founder & Developer of StackAmit**, I enjoy turning ideas into real-world applications. Currently, I'm exploring Artificial Intelligence, Data Science, and emerging technologies. I believe in learning by building, solving problems, and continuously evolving with technology.
 - 🚀 Founder & Developer of **[StackAmit](https://stackamit.netlify.app/)**
-- 🧩 Interested in full-stack development, developer tools, AI and data-driven applications
-- 🔬 Exploring computer vision, automation and applied AI
-- 📚 Focused on strengthening engineering fundamentals through hands-on projects
 - 📍 Jaipur, Rajasthan, India
-
-> I believe in learning by building, solving real problems, and improving one iteration at a time.
-
+- 💡 **Interests:** Software Development · Data Science · Artificial Intelligence · Web Development · Networking
 ## 🧰 Tech Stack
 
 <div align="center">
@@ -51,61 +47,62 @@ I'm **Amit Kumar**, a Computer Science & Engineering student and Full-Stack Deve
 ## 🚀 Featured Projects
 
 <!-- PROJECTS:START -->
-### [StackAmit-IDE for Developers](https://github.com/stackamit/StackAmit-IDE)
-A cross-platform development environment featuring a Monaco-based editor, online compilation, multi-file workspace, interactive terminal and Electron desktop support.
+### [StackAmit-IDE for developers](https://stackamit-ide.netlify.app/)
 
-`React` `Vite` `Node.js` `Express` `MongoDB` `Electron` `TypeScript`
+StackAmit-IDE is a full-featured, cross-platform Integrated Development Environment (IDE) designed to provide developers and students with a professional coding experience through both web browsers and desktop applications. The platform combines a powerful Monaco-based code editor with an integrated code execution engine, multi…
 
-[Repository](https://github.com/stackamit/StackAmit-IDE) · [Live Demo](https://stackamit-ide.netlify.app/)
+`React.js` `JavaScript` `Vite` `Node.js` `Express.js` `MongoDB` `Mongoose` `Electron`
 
-### [StackAmit — Learning & Developer Platform](https://stackamit.netlify.app/)
-An EdTech and developer ecosystem for internships, learning resources, technical articles, DSA practice and role-based dashboards.
+[Repository](https://github.com/stackamit/StackAmit-IDE.git) · [Live Demo](https://stackamit-ide.netlify.app/)
 
-`MERN Stack` `MongoDB Atlas` `JWT` `REST APIs` `SendGrid`
+### [StackAmit – All-in-One Learning, Internship & Developer Platform](https://stackamit.netlify.app/)
 
-[Repository](https://github.com/stackamit/StackAmit) · [Live Demo](https://stackamit.netlify.app/)
+StackAmit is an all-in-one EdTech and developer-focused platform designed to make learning, skill development, and internship management easier and more accessible. The platform provides a centralized ecosystem where students can explore internships, access learning resources, read technical articles, practice Data Structures a…
 
-### [ObjectIQ — AI Human & Weapon Detection](https://github.com/CsWithAk/Object_IQ)
-A computer-vision surveillance platform using YOLOv8 and DeepSORT for object detection, multi-object tracking, crowd monitoring, event logging and alerts.
+`React.js` `JavaScript` `HTML5` `CSS3` `Tailwind CSS` `Node.js` `Express.js` `MongoDB Atlas`
 
-`Python` `YOLOv8` `DeepSORT` `OpenCV` `MongoDB`
+[Repository](https://github.com/stackamit/StackAmit.git) · [Live Demo](https://stackamit.netlify.app/)
 
-[Repository](https://github.com/CsWithAk/Object_IQ)
+### ObjectIQ An AI powered Human and Weapon Detection System
+
+ObjectIQ is a complete end-to-end computer vision and IoT surveillance platform. It performs live video analysis using a YOLOv8 nano model, tracks multiple objects across frames with DeepSORT, counts people and generates heatmaps, detects suspicious items (weapons and related objects), applies intelligent filtering to reduce fa…
+
+`HTML:5` `CSS` `Java Script` `Python` `MongoDB Atlas` `YOLO model` `Deep SORT algorithm` `Weapon Detection Model`
+
+[Repository](https://github.com/CsWithAk/Object_IQ.git)
 <!-- PROJECTS:END -->
 
 ## 💼 Experience
 
-**Founder & Full-Stack Developer — StackAmit**  
-*Jaipur, Rajasthan, India · Sept 2026*
-
-Building an EdTech and developer platform with internship management, learning resources, DSA practice, technical articles and role-based dashboards.
-
-`React.js` `JavaScript` `Tailwind CSS` `Node.js` `Express.js` `MongoDB Atlas` `JWT` `REST APIs`
-
+**Founder & Full Stack Developer — StackAmit**  
+Sept 2026 · Jaipur, Rajasthan, India  
+StackAmit is an all-in-one EdTech and developer-focused platform designed to make learning, skill development, and internship management easier and more accessible. The platform provides a centralized ecosystem where students can explore internships, access l…
 ## 🎓 Education
 
 **Bachelor of Computer Science & Engineering**  
-Jagannath University, Jaipur · 2023–2027
+Jagannath University, Jaipur · 2023 - 2027 · Jaipur, Rajasthan, India
 
+**Senior Secondary (ISc)**  
+R. L. S. Y. College, Bettiah · 2021 - 2023 · Bettiah, Bihar, India
+
+**Secondary**  
+Kamal Prasad H.S. Inarwa Bazar, Mainatan · 2020 - 2021 · Mainatan, Bihar, India
 ## 📄 Research & Publications
 
-1. **Study on Language Barrier in Healthcare: A Literature-based Study for Improving Patients' Communication**  
-   4th International Conference on Engineering, Social Sciences & Management (ICESSM-2026) · May 2026  
-   [ResearchGate](https://www.researchgate.net/publication/417643333_Study_on_Language_Barrier_in_Healthcare_A_Literature-Based_Study_for_Improving_Patients'_Communication) · [Paper PDF](https://drive.google.com/uc?export=download&id=1R7b93941sVN0DeQUvRGoqKcOCrR1GbUl)
-
-2. **AI-powered Smart Surveillance System for Human and Weapon Detection System**  
-   International Journal of Scientific Research & Management (IJSREM) · June 2026  
-   [DOI](https://doi.org/10.55041/IJSREM65287) · [ResearchGate](https://www.researchgate.net/publication/407554143_AI-powered_Smart_Surveillance_System_for_Human_and_Weapon_Detection_System)
-
+- **Study on Language Barrier in Healthcare: A Literature-based Study for Improving Patients' Communication**  
+  Conference: 4th International Conference on Engineering, Social Sciences & Management ICESSM -2026 · May - 2026  
+  [ResearchGate](https://www.researchgate.net/publication/417643333_Study_on_Language_Barrier_in_Healthcare_A_Literature-Based_Study_for_Improving_Patients'_Communication) · [PDF](https://drive.google.com/uc?export=download&id=1R7b93941sVN0DeQUvRGoqKcOCrR1GbUl)
+- **AI-powered Smart Surveillance System for Human and Weapon Detection System**  
+  Published at International Journal of Scientific Research & Management (IJSREM) · Jun-2026  
+  [DOI](https://www.doi.org/10.55041/IJSREM65287) · [ResearchGate](https://www.researchgate.net/publication/407554143_AI-powered_Smart_Surveillance_System_for_Human_and_Weapon_Detection_System) · [PDF](https://ijsrem.com/download/ai-powered-smart-surveillance-system-for-human-and-weapon-detection-system)
 ## 🏅 Certifications
 
-- **Indian Knowledge System** — SWAYAM, NITTTR Bhopal
-- **Python Programming** — GeeksforGeeks
-- **Kushal Yuva Program** — BSDM Patna
-- **University Emerging Technologies** — Edunet Foundation × AICTE
-- **Python Programming Internship** — Infosys Springboard
-- **Web Development** — Edunet Foundation
-
+- **[Indian Knowledge System – SWAYAM Online Course Certification](https://drive.google.com/uc?export=download&id=1qVSV2BI0_JEu13r_fm64WNpATSTRULc9)** — SWAYAM - NITTTR Bhopal · July – Dec 2024
+- **[Python Programming](https://drive.google.com/uc?export=download&id=1IurZuRx2j52MqJx0WEUmzPy4dS9hx6Yy)** — GeeksForGeeks · Nov - 2025
+- **[Kushal Yuva Program](https://drive.google.com/uc?export=download&id=1IX7IhcpzYT-yAbw0UddevwMRs-z-wxrv)** — BSDM Patna · Nov 2021 - March 2022
+- **[University Emerging Technologies](https://drive.google.com/uc?export=download&id=1moNRdaf_BsppVUci6Mz4IpAD_cYZaKXn)** — Edunet Foundation in collaboration with AICTE. · Aug - 2026
+- **[Python Programming Intern](https://drive.google.com/uc?export=download&id=1pqkbcehb8T1WGni8hyLuIELG7f3h5EjM)** — Infosys Springboard · Nov/2025 - Jan/2026
+- **[Web development](https://drive.google.com/uc?export=download&id=1nwu33d75a853fhk2aM9TgA0UcBbJgrot)** — Edunet Foundation · Summer 2024
 ## 📊 GitHub Analytics
 
 <div align="center">
